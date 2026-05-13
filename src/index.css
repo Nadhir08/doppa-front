@@ -1,0 +1,54 @@
+/* Google Fonts must be first */
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  /* Doppa Design System — Primary Palette */
+  --color-primary: #6C3FF5;
+  --color-primary-hover: #7D52F7;
+  --color-secondary: #2563EB;
+  --color-accent: #A78BFA;
+
+  /* Dark Mode surfaces */
+  --color-bg: #080B14;
+  --color-surface: #0F1424;
+  --color-surface-hover: #151C30;
+  --color-border: #1E2A45;
+  --color-text: #F0F4FF;
+  --color-text-muted: #8892AA;
+
+  /* Light Mode surfaces */
+  --color-bg-light: #F5F7FF;
+  --color-surface-light: #FFFFFF;
+  --color-border-light: #E2E8F8;
+  --color-text-light: #0D1226;
+
+  /* Status */
+  --color-success: #10B981;
+  --color-warning: #F59E0B;
+  --color-danger: #EF4444;
+
+  /* Typography */
+  --font-display: 'Sora', system-ui, sans-serif;
+  --font-sans: 'DM Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Consolas', monospace;
+}
+
+/* Base reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'DM Sans', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #F5F7FF;
+  color: #0D1226;
+}
+
+#root {
+  min-height: 100vh;
+}
